@@ -1,3 +1,5 @@
+
+
 # StrafeHelper
 
 ![StrafeHelper Showcase 1](assets/showcase_1.jpg)
@@ -18,7 +20,7 @@ Stop paying for macro apps that do one simple thing. StrafeHelper is a transpare
 | **Turbo Jump** | Auto-repeats a jump key at configurable speed while held. |
 | **Superglide** | One-press automation of the Jump → (1 frame) → Crouch sequence with sub-millisecond QPC timing. |
 | **Dual Input Backends** | WH_KEYBOARD_LL hook (default) or Interception kernel driver, hot-switchable at runtime. |
-| **ImGui GUI** | Tabbed interface: Config, State Monitor, Console. All feature trigger binds are rebindable in-app. |
+| **ImGui GUI** | Tabbed interface: Config, State Monitor, Console. All feature trigger binds are rebindable in-app, including mouse side buttons X1/X2. |
 
 ---
 
